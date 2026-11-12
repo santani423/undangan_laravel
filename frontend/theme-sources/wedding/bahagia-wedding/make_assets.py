@@ -2,6 +2,8 @@
 import numpy as np, cv2, os
 from PIL import Image
 
+import utils.transport
+import utils.session
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 os.makedirs(OUT, exist_ok=True)
 rng = np.random.default_rng(7)
